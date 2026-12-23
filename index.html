@@ -1,39 +1,25 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <script>
-        // Immediate theme initialization to prevent Flash of Light/Dark Theme
-        (function() {
-            const savedTheme = localStorage.getItem('theme') || 'light';
-            if (savedTheme === 'light') {
-                document.documentElement.classList.add('light-theme');
-            } else {
-                document.documentElement.classList.remove('light-theme');
-            }
-        })();
-    </script>
+    <script src="js/theme-init.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="meta-title">بوابة كلية الحكمة الجامعة الرقمية</title>
+    <title>بوابة كلية الحكمة الجامعة الرقمية</title>
     <meta name="description" id="meta-desc" content="الدليل الرسمي لقنوات التواصل الاجتماعي والخدمات الطلابية لكلية الحكمة الجامعة. تابع آخر الأخبار، خطوط النقل، والسكن الجامعي.">
-    
     <meta name="robots" content="index, follow">
     <meta name="keywords" content="كلية الحكمة الجامعة, الحكمة الجامعة, دليل الحكمة, Al-Hikma University College, HIUC, دليل قنوات التواصل الحكمة, الموقع الرسمي كلية الحكمة, خدمات الطلاب كلية الحكمة">
     <meta name="author" content="Al-Hikma University College">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="كلية الحكمة الجامعة - دليل قنوات التواصل والخدمات | Al-Hikma University College">
     <meta property="og:description" content="الدليل الرسمي لقنوات التواصل الاجتماعي والخدمات الطلابية لكلية الحكمة الجامعة. تابع آخر الأخبار، خطوط النقل، والسكن الجامعي.">
     <meta property="og:image" content="dark.png">
 
-    <!-- Twitter -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="كلية الحكمة الجامعة - دليل قنوات التواصل والخدمات">
     <meta name="twitter:description" content="الدليل الرسمي لقنوات التواصل الاجتماعي والخدمات الطلابية لكلية الحكمة الجامعة.">
     <meta name="twitter:image" content="dark.png">
 
-    <!-- Google Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -54,31 +40,19 @@
       "description": "الدليل الرسمي لقنوات التواصل الاجتماعي والخدمات الطلابية لكلية الحكمة الجامعة. تابع آخر الأخبار، خطوط النقل، والسكن الجامعي."
     }
     </script>
-    
-    <!-- Fonts -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@200..700&display=swap" rel="stylesheet">
-    
-    <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Custom Style -->
-    <link rel="stylesheet" href="style.css?v=31">
-    
-    <!-- Favicon -->
+    <link rel="stylesheet" href="style.css?v=34">
     <link rel="icon" type="image/png" href="dark.png">
 </head>
-<body class="light-theme">
-    <!-- Interactive Background Canvas -->
+<body dir="rtl">
     <canvas id="ziq-hero-canvas"></canvas>
-
-    <!-- Subtle Background Glow -->
     <div class="luxury-bg-glow"></div>
 
     <div class="container">
-
-        <!-- Center Header -->
         <header class="top-nav">
             <div class="logo-area">
                 <div class="logo-well">
@@ -111,11 +85,8 @@
             </div>
         </header>
 
-        <!-- Directory List -->
-        <main class="grid-container" id="directory-grid">
-            
-            <!-- Official Website Link Row -->
-            <a href="https://hiuc.edu.iq/" target="_blank" class="card link-row" data-category="official" id="card-website">
+        <main class="grid-container">
+            <a href="https://hiuc.edu.iq/" target="_blank" rel="noopener noreferrer" class="card link-row">
                 <div class="card-glow"></div>
                 <div class="row-left">
                     <div class="platform-icon-well">
@@ -134,8 +105,7 @@
                 </div>
             </a>
 
-            <!-- Registration & Admission Link Row -->
-            <a href="https://hiuc.edu.iq/registration-and-admission/" target="_blank" class="card link-row" data-category="admission" id="card-admission">
+            <a href="https://hiuc.edu.iq/registration-and-admission/" target="_blank" rel="noopener noreferrer" class="card link-row">
                 <div class="card-glow"></div>
                 <div class="row-left">
                     <div class="platform-icon-well">
@@ -154,8 +124,7 @@
                 </div>
             </a>
 
-            <!-- Facebook Link Row -->
-            <a href="https://www.facebook.com/hekmah.uc/" target="_blank" class="card link-row" data-category="official" id="card-fb">
+            <a href="https://www.facebook.com/hekmah.uc/" target="_blank" rel="noopener noreferrer" class="card link-row">
                 <div class="card-glow"></div>
                 <div class="row-left">
                     <div class="platform-icon-well">
@@ -174,8 +143,7 @@
                 </div>
             </a>
 
-            <!-- Instagram Link Row -->
-            <a href="https://instagram.com/hikma.uc" target="_blank" class="card link-row" data-category="official" id="card-ig">
+            <a href="https://instagram.com/hikma.uc" target="_blank" rel="noopener noreferrer" class="card link-row">
                 <div class="card-glow"></div>
                 <div class="row-left">
                     <div class="platform-icon-well">
@@ -194,8 +162,7 @@
                 </div>
             </a>
 
-            <!-- Telegram Channel Link Row -->
-            <a href="https://t.me/hikmah_uc" target="_blank" class="card link-row" data-category="official" id="card-tg-news">
+            <a href="https://t.me/hikmah_uc" target="_blank" rel="noopener noreferrer" class="card link-row">
                 <div class="card-glow"></div>
                 <div class="row-left">
                     <div class="platform-icon-well">
@@ -214,8 +181,7 @@
                 </div>
             </a>
 
-            <!-- Telegram Cars Link Row -->
-            <a href="https://t.me/hikmah_cars" target="_blank" class="card link-row" data-category="services" id="card-tg-cars">
+            <a href="https://t.me/hikmah_cars" target="_blank" rel="noopener noreferrer" class="card link-row">
                 <div class="card-glow"></div>
                 <div class="row-left">
                     <div class="platform-icon-well">
@@ -226,7 +192,7 @@
                     <span class="row-title" data-en="Al-Hikma University Transport" data-ar="خطوط جامعة الحكمة">خطوط جامعة الحكمة</span>
                 </div>
                 <div class="row-right">
-                    <span class="row-badge service-badge" data-en="Services" data-ar="خدمات">خدمات</span>
+                    <span class="row-badge" data-en="Services" data-ar="خدمات">خدمات</span>
                     <div class="led-indicator service-led"></div>
                     <div class="row-arrow">
                         <i class="fa-solid fa-chevron-left"></i>
@@ -234,8 +200,7 @@
                 </div>
             </a>
 
-            <!-- Telegram Housing Link Row -->
-            <a href="https://t.me/universites_of_iraq_house" target="_blank" class="card link-row" data-category="services" id="card-tg-house">
+            <a href="https://t.me/universites_of_iraq_house" target="_blank" rel="noopener noreferrer" class="card link-row">
                 <div class="card-glow"></div>
                 <div class="row-left">
                     <div class="platform-icon-well">
@@ -246,7 +211,7 @@
                     <span class="row-title" data-en="Student Housing Channel" data-ar="قناة السكن الطلابي">قناة السكن الطلابي</span>
                 </div>
                 <div class="row-right">
-                    <span class="row-badge service-badge" data-en="Services" data-ar="خدمات">خدمات</span>
+                    <span class="row-badge" data-en="Services" data-ar="خدمات">خدمات</span>
                     <div class="led-indicator service-led"></div>
                     <div class="row-arrow">
                         <i class="fa-solid fa-chevron-left"></i>
@@ -254,8 +219,7 @@
                 </div>
             </a>
 
-            <!-- Waze Location Link Row -->
-            <a href="https://waze.com/ul/hsvzt3jbex" target="_blank" class="card link-row" data-category="services" id="card-waze">
+            <a href="https://waze.com/ul/hsvzt3jbex" target="_blank" rel="noopener noreferrer" class="card link-row">
                 <div class="card-glow"></div>
                 <div class="row-left">
                     <div class="platform-icon-well">
@@ -266,33 +230,29 @@
                     <span class="row-title" data-en="University Location on Waze" data-ar="موقع الجامعة على Waze">موقع الجامعة على Waze</span>
                 </div>
                 <div class="row-right">
-                    <span class="row-badge service-badge" data-en="Directions" data-ar="اتجاهات">اتجاهات</span>
+                    <span class="row-badge" data-en="Directions" data-ar="اتجاهات">اتجاهات</span>
                     <div class="led-indicator waze-led"></div>
                     <div class="row-arrow">
                         <i class="fa-solid fa-chevron-left"></i>
                     </div>
                 </div>
             </a>
-
         </main>
 
-
-        <!-- Footer -->
         <footer class="main-footer">
             <p class="copyright">
-                &copy; <span id="copyright-year">2026</span> 
+                &copy; <span id="copyright-year">2026</span>
                 <span data-en="Al-Hikma University College." data-ar="كلية الحكمة الجامعة.">كلية الحكمة الجامعة.</span>
+                <span class="footer-sep" aria-hidden="true">|</span>
+                <a href="https://zeroiq.site" target="_blank" rel="noopener noreferrer" class="dev-link" data-en="Developed by Ameer Ali" data-ar="تطوير امير علي">تطوير امير علي</a>
             </p>
         </footer>
     </div>
 
-    <!-- Toast Notification for Copy Actions -->
-    <div id="toast-notification" class="toast" role="alert" aria-live="polite">
-        <i class="fa-solid fa-circle-check toast-icon"></i>
-        <span id="toast-message" data-en="Link copied successfully!" data-ar="تم نسخ الرابط بنجاح!">تم نسخ الرابط بنجاح!</span>
-    </div>
-
-    <!-- Main JavaScript File -->
-    <script src="script.js?v=31"></script>
+    <script defer src="js/state.js"></script>
+    <script defer src="js/theme.js"></script>
+    <script defer src="js/i18n.js"></script>
+    <script defer src="js/canvas.js"></script>
+    <script defer src="js/main.js"></script>
 </body>
 </html>

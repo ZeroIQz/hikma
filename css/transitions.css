@@ -1,0 +1,67 @@
+@media (max-height: 580px) {
+    .container {
+        padding: 0.5rem 0.75rem;
+    }
+
+    .grid-container {
+        gap: 0.3rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .link-row {
+        padding: 0.4rem 0.75rem;
+    }
+}
+
+html.theme-transitioning-to-dark *,
+html.theme-transitioning-to-light * {
+    transition: none !important;
+}
+
+::view-transition-group(root) {
+    animation-duration: 1.1s;
+    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+    height: 100%;
+}
+
+html.theme-transitioning-to-dark::view-transition-new(root) {
+    animation: sweep-left-to-right 1.1s cubic-bezier(0.4, 0, 0.2, 1) both;
+    z-index: 9999;
+}
+
+html.theme-transitioning-to-dark::view-transition-old(root) {
+    z-index: 1;
+}
+
+html.theme-transitioning-to-light::view-transition-new(root) {
+    animation: sweep-right-to-left 1.1s cubic-bezier(0.4, 0, 0.2, 1) both;
+    z-index: 9999;
+}
+
+html.theme-transitioning-to-light::view-transition-old(root) {
+    z-index: 1;
+}
+
+@keyframes sweep-left-to-right {
+    from {
+        clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+    }
+    to {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+}
+
+@keyframes sweep-right-to-left {
+    from {
+        clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+    }
+    to {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+}

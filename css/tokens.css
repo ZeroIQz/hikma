@@ -1,0 +1,49 @@
+:root {
+    --bg-color: #1a1c23;
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --text-muted: #475569;
+
+    --neo-shadow: 6px 6px 12px #0f1015, -6px -6px 12px #252831;
+    --neo-shadow-hover: 8px 8px 16px #0f1015, -8px -8px 16px #252831;
+    --neo-inset: inset 4px 4px 8px #0f1015, inset -4px -4px 8px #252831;
+    --neo-inset-small: inset 2px 2px 4px #0f1015, inset -2px -2px 4px #252831;
+    --neo-btn-shadow: 2px 2px 5px #0f1015, -2px -2px 5px #252831;
+
+    --title-color-start: #00d2ff;
+    --title-color-end: #ffffff;
+
+    --fb-color: #3b82f6;
+    --ig-color: #ec4899;
+    --tg-color: #0ea5e9;
+    --waze-color: #06b6d4;
+    --service-color: #10b981;
+    --gold-accent: #d4af37;
+    --admission-color: #a855f7;
+
+    --transition-smooth: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.25s ease, color 0.25s ease;
+}
+
+html.light-theme {
+    --bg-color: #e6ebf4;
+    --text-primary: #1e293b;
+    --text-secondary: #475569;
+    --text-muted: #94a3b8;
+
+    --neo-shadow: 6px 6px 12px #c2c9d6, -6px -6px 12px #ffffff;
+    --neo-shadow-hover: 8px 8px 16px #c2c9d6, -8px -8px 16px #ffffff;
+    --neo-inset: inset 4px 4px 8px #c2c9d6, inset -4px -4px 8px #ffffff;
+    --neo-inset-small: inset 2px 2px 4px #c2c9d6, inset -2px -2px 4px #ffffff;
+    --neo-btn-shadow: 2px 2px 5px #c2c9d6, -2px -2px 5px #ffffff;
+
+    --title-color-start: #0284c7;
+    --title-color-end: #0f172a;
+
+    --fb-color: #1d4ed8;
+    --ig-color: #db2777;
+    --tg-color: #0369a1;
+    --waze-color: #0891b2;
+    --service-color: #047857;
+    --gold-accent: #b45309;
+    --admission-color: #7e22ce;
+}

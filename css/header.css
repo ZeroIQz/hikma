@@ -1,0 +1,210 @@
+.top-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(0.35rem, 1.2vh, 1rem);
+    padding-bottom: clamp(0.5rem, 1.5vh, 1.25rem);
+    margin-bottom: clamp(0.5rem, 1.8vh, 1.5rem);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    position: relative;
+    width: 100%;
+}
+
+html.light-theme .top-nav {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.logo-well {
+    width: clamp(60px, 9.5vh, 90px);
+    height: clamp(60px, 9.5vh, 90px);
+    border-radius: 50%;
+    background-color: var(--bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--neo-inset);
+    margin-bottom: 0.15rem;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(0.3rem, 0.8vh, 0.5rem);
+    width: 100%;
+}
+
+.college-logo {
+    width: clamp(44px, 7vh, 68px);
+    height: clamp(44px, 7vh, 68px);
+    object-fit: contain;
+    transition: var(--transition-smooth);
+}
+
+.college-logo:hover {
+    transform: scale(1.05);
+}
+
+html:not(.light-theme) .logo-dark-theme {
+    display: block;
+}
+
+html:not(.light-theme) .logo-light-theme {
+    display: none;
+}
+
+html.light-theme .logo-dark-theme {
+    display: none;
+}
+
+html.light-theme .logo-light-theme {
+    display: block;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.logo-title {
+    font-size: clamp(1.1rem, 2.2vh, 1.45rem);
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--title-color-start) 0%, var(--title-color-end) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.nav-controls {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.lang-selector-neo {
+    display: flex;
+    gap: 6px;
+    background-color: var(--bg-color);
+    padding: 4px;
+    border-radius: 12px;
+    box-shadow: var(--neo-inset-small);
+    position: relative;
+    direction: ltr !important;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lang-slider {
+    width: 50px;
+    height: 26px;
+    background-color: var(--bg-color);
+    box-shadow: var(--neo-btn-shadow);
+    border-radius: 9px;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    z-index: 1;
+    transition: transform 0.28s cubic-bezier(0.25, 0.8, 0.25, 1.15), background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lang-selector-neo.active-en .lang-slider {
+    transform: translateX(0);
+}
+
+.lang-selector-neo.active-ar .lang-slider {
+    transform: translateX(56px);
+}
+
+.lang-btn {
+    width: 50px;
+    height: 26px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 0.72rem;
+    font-weight: 800;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+    transition: var(--transition-smooth);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+}
+
+.lang-btn.active {
+    color: var(--gold-accent);
+}
+
+.lang-btn:not(.active) {
+    color: var(--text-secondary);
+}
+
+.theme-controls {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.theme-selector-neo {
+    display: flex;
+    gap: 6px;
+    background-color: var(--bg-color);
+    padding: 4px;
+    border-radius: 12px;
+    box-shadow: var(--neo-inset-small);
+    position: relative;
+    direction: ltr !important;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.theme-slider {
+    width: 34px;
+    height: 26px;
+    background-color: var(--bg-color);
+    box-shadow: var(--neo-btn-shadow);
+    border-radius: 9px;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    z-index: 1;
+    transition: transform 0.28s cubic-bezier(0.25, 0.8, 0.25, 1.15), background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.theme-selector-neo.active-dark .theme-slider {
+    transform: translateX(0);
+}
+
+.theme-selector-neo.active-light .theme-slider {
+    transform: translateX(40px);
+}
+
+.theme-btn {
+    width: 34px;
+    height: 26px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+    transition: var(--transition-smooth);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    color: var(--text-secondary);
+}
+
+.theme-selector-neo.active-dark .btn-dark {
+    color: var(--gold-accent);
+}
+
+.theme-selector-neo.active-light .btn-light {
+    color: #f59e0b;
+}
