@@ -13,12 +13,35 @@
     });
   }
 
+  function syncTooltipTheme(theme) {
+    const fx = window.SakugaFX;
+    if (!fx) return;
+    fx.tune.theme = 'Manga Ink';
+    fx.tune.accent = theme === 'light' ? '#0f2344' : '#d4af37';
+    fx.applyTune();
+    if (theme !== 'light') {
+      fx.P.fill = '#1a1c23';
+      fx.P.shade = '#252831';
+      fx.P.shadeDeep = '#d4af37';
+      fx.P.line = '#e2e8f0';
+      fx.P.ink = '#d4af37';
+      fx.P.sfx = ['#1a1c23', '#d4af37'];
+    }
+    const s = document.documentElement.style;
+    s.removeProperty('--sk-ink');
+    s.removeProperty('--sk-soft');
+    s.removeProperty('--sk-pri');
+    s.removeProperty('--sk-acc');
+    s.removeProperty('--sk-dim');
+  }
+
   function applyTheme(toggleEl, theme, isInitialLoad = false) {
     const htmlEl = document.documentElement;
     const commit = () => {
       htmlEl.classList.toggle('light-theme', theme === 'light');
       app.saveTheme(theme);
       updateThemeSwitcherUI(toggleEl, theme);
+      syncTooltipTheme(theme);
     };
 
     if (!isInitialLoad && document.startViewTransition) {

@@ -45,7 +45,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@200..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=34">
+    <link rel="stylesheet" href="style.css?v=40">
     <link rel="icon" type="image/png" href="dark.png">
 </head>
 <body dir="rtl">
@@ -244,11 +244,19 @@
                 &copy; <span id="copyright-year">2026</span>
                 <span data-en="Al-Hikma University College." data-ar="كلية الحكمة الجامعة.">كلية الحكمة الجامعة.</span>
                 <span class="footer-sep" aria-hidden="true">|</span>
-                <a href="https://zeroiq.site" target="_blank" rel="noopener noreferrer" class="dev-link" data-en="Developed by Amir Ali" data-ar="تطوير امير علي">تطوير امير علي</a>
+                <sakuga-tooltip id="credit-tooltip" text="zeroiq.site" label="zeroiq.site">
+                    <a href="https://zeroiq.site" target="_blank" rel="noopener noreferrer" class="dev-link">
+                        <span data-en="Developed by Amir Ali" data-ar="تطوير امير علي">تطوير امير علي</span>
+                        <svg class="dev-arrow" viewBox="0 0 16 16" aria-hidden="true">
+                            <path d="M5 11 11 5M6 5h5v5"></path>
+                        </svg>
+                    </a>
+                </sakuga-tooltip>
             </p>
         </footer>
     </div>
 
+    <script defer src="js/sakuga/tooltip.js"></script>
     <script defer src="js/state.js"></script>
     <script defer src="js/theme.js"></script>
     <script defer src="js/i18n.js"></script>

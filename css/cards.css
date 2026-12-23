@@ -185,6 +185,7 @@ html.light-theme .main-footer {
 }
 
 .copyright {
+    font-family: 'Readex Pro', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-size: clamp(0.68rem, 1.1vh, 0.75rem);
     color: var(--text-primary);
     transition: color 0.3s ease;
@@ -195,11 +196,64 @@ html.light-theme .main-footer {
     color: var(--text-muted);
 }
 
+#credit-tooltip {
+    margin-top: 0;
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+    font-family: 'Readex Pro', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: inherit;
+    --sk-card: #1a1c23;
+    --sk-ink: #e2e8f0;
+    --sk-acc: #d4af37;
+    --sk-soft: #0f1015;
+    --sk-bw: 2px;
+    --sk-sh: 2px 2px 0 #0f1015;
+}
+
+html.light-theme #credit-tooltip {
+    --sk-card: #ffffff;
+    --sk-ink: #111116;
+    --sk-acc: #0f2344;
+    --sk-soft: #c3cee2;
+    --sk-sh: 2px 2px 0 #111116;
+}
+
+#credit-tooltip::part(button) {
+    width: auto;
+    height: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    box-shadow: none;
+}
+
+#credit-tooltip::part(tip) {
+    font-family: 'Readex Pro', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 0.78rem;
+    padding: 6px 11px;
+    direction: ltr;
+}
+
 .dev-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'Readex Pro', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: var(--text-secondary);
     text-decoration: none;
     font-weight: 600;
     transition: color 0.25s ease;
+}
+
+.dev-arrow {
+    width: 12px;
+    height: 12px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: square;
 }
 
 .dev-link:hover {
